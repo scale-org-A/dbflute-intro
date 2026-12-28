@@ -1,0 +1,76 @@
+# common
+.DS_Store
+/bin
+build/
+target/
+work/
+tmp/
+temp/
+*.lck
+*.log
+*.swp
+.cvsignore
+
+# Eclipse
+# o GradleでEclipse設定ファイルを自動生成するのでほとんどignore
+# o 生成される設定ファイルの詳細は、eclipse.gradle を参照
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+**/.idea/*
+!**/.idea/codeStyles
+!**/.idea/inspectionProfiles
+!**/.idea/checkstyle-idea.xml
+!**/.idea/encodings.xml
+!**/.idea/misc.xml
+!**/.idea/saveactions_settings.xml
+!**/.idea/prettier.xml
+**/*.iml
+/out
+
+# Java
+classes/
+*.class
+
+# Gradle
+.gradle/
+/gradle-app.setting
+/gradle/launch4j/mac
+/gradle/launch4j/win
+
+# Middleware
+localdb/*
+!localdb/my-docker.cnf
+localap/
+etc/introdb/introdb.mv.db
+etc/testdb
+
+# DBFlute
+latest-data.zip
+/dbflute_jflutedb
+/dbflute_decodb
+/dbflute_hakibadb
+/dbflute_cabosdb
+/dbflute_tanaryodb
+/dbflute_shinydb
+/dbflute_testdb
+/dbflute_maihamadb
+/dbflute_new_maihamadb
+/dbflute-intro.jar
+/dbflute-intro.war
+
+# LastaFlute
+trial_config.ignored
+
+# node
+node_modules/
+.sass-cache/
+.tmp/
+dist/
+
+# Exceptions
+!src/main/java/org/dbflute/intro/app/web/log/
+!src/test/java/org/dbflute/intro/app/web/log/
+!/src/main/java/org/dbflute/intro/app/logic/log/

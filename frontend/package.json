@@ -1,0 +1,64 @@
+{
+  "name": "dbflute-intro",
+  "version": "0.5.0",
+  "scripts": {
+    "start": "webpack-dev-server --mode development --hot=true --port 3001 --open",
+    "dev": "webpack --mode development",
+    "build": "webpack --mode production",
+    "test": "jest --config jest.config.js --no-cache",
+    "prepare": "cd .. && husky install frontend/.husky"
+  },
+  "lint-staged": {
+    "**/*.js": "npx prettier --write",
+    "**/*.ts": "npx prettier --write"
+  },
+  "dependencies": {
+    "@riotjs/route": "^10.0.0",
+    "axios": "^0.36.0",
+    "i18next": "^27.2.9",
+    "prismjs": "^1.30.0",
+    "riot": "^7.0.3",
+    "riot-observable": "^3.0.0",
+    "semantic-ui-riot": "^2.2.4",
+    "sortablejs": "^1.15.7",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.17.12",
+    "@babel/preset-env": "^7.17.12",
+    "@riotjs/compiler": "^6.3.2",
+    "@riotjs/hot-reload": "^6.0.1",
+    "@riotjs/webpack-loader": "^6.0.0",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.20.7",
+    "@types/prismjs": "^1.26.0",
+    "@types/sortablejs": "^1.15.9",
+    "@typescript-eslint/eslint-plugin": "5.33.0",
+    "babel-jest": "^30.5.2",
+    "babel-loader": "^8.2.5",
+    "css-loader": "^7.1.5",
+    "eslint": "^8.14.0",
+    "eslint-config-prettier": "8.5.0",
+    "eslint-plugin-html": "^6.2.0",
+    "eslint-plugin-jest": "^27.2.2",
+    "eslint-webpack-plugin": "^3.1.1",
+    "husky": "^8.0.1",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "lint-staged": "^13.0.3",
+    "prettier": "2.7.1",
+    "style-loader": "^3.3.1",
+    "ts-jest": "^29.4.15",
+    "ts-loader": "^9.3.1",
+    "typescript": "^6.0.3",
+    "webpack": "^5.108.3",
+    "webpack-cli": "^7.1.0",
+    "webpack-dev-server": "^5.2.6"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

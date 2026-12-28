@@ -1,0 +1,5 @@
+map:{
+	; url			= jdbc:mysql://localhost:3306/trohamasyncdb?characterEncoding=UTF-8
+	; user			= trohamasyncdb
+	; password		= trohamasyncdb
+}
